@@ -1,22 +1,27 @@
 {
-  "generated_at": "2026-12-03T03:45:13Z",
-  "total_jobs": 15673,
-  "collected": 15118,
-  "carried": 736,
-  "duplicates_removed": 181,
+  "generated_at": "2026-12-04T05:10:00Z",
+  "total_jobs": 15762,
+  "collected": 13171,
+  "carried": 2612,
+  "duplicates_removed": 21,
   "sources": {
     "arbeitnow": {
       "boards": 1,
-      "jobs": 1967,
-      "errors": [],
+      "jobs": 0,
+      "errors": [
+        {
+          "board": "arbeitnow",
+          "error": "HTTP 429"
+        }
+      ],
       "capped": [],
-      "status": "complete",
-      "seconds": 66.7,
-      "carried": 0
+      "status": "failed",
+      "seconds": 22.4,
+      "carried": 1806
     },
     "bundesagentur": {
       "boards": 1,
-      "jobs": 4537,
+      "jobs": 4563,
       "errors": [],
       "capped": [
         {
@@ -25,34 +30,39 @@
         }
       ],
       "status": "partial",
-      "seconds": 58.2,
+      "seconds": 51.4,
       "carried": 0
     },
     "greenhouse": {
       "boards": 35,
-      "jobs": 923,
-      "errors": [],
+      "jobs": 916,
+      "errors": [
+        {
+          "board": "getyourguide",
+          "error": "Client error '404 Not Found' for url 'https://boards-api.greenhouse.io/v1/boards/getyourguide/jobs?content=true'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/40"
+        }
+      ],
       "capped": [],
-      "status": "complete",
-      "seconds": 40.4,
+      "status": "partial",
+      "seconds": 35.5,
       "carried": 0
     },
     "ashby": {
       "boards": 28,
-      "jobs": 509,
+      "jobs": 506,
       "errors": [],
       "capped": [],
       "status": "complete",
-      "seconds": 21.0,
+      "seconds": 19.5,
       "carried": 0
     },
     "smartrecruiters": {
       "boards": 35,
-      "jobs": 4041,
+      "jobs": 4121,
       "errors": [],
       "capped": [],
       "status": "complete",
-      "seconds": 160.2,
+      "seconds": 167.6,
       "carried": 0
     },
     "lever": {
@@ -61,16 +71,16 @@
       "errors": [],
       "capped": [],
       "status": "complete",
-      "seconds": 11.3,
+      "seconds": 40.7,
       "carried": 0
     },
     "personio": {
       "boards": 6,
-      "jobs": 287,
+      "jobs": 284,
       "errors": [],
       "capped": [],
       "status": "complete",
-      "seconds": 5.3,
+      "seconds": 5.9,
       "carried": 0
     },
     "recruitee": {
@@ -79,37 +89,37 @@
       "errors": [],
       "capped": [],
       "status": "complete",
-      "seconds": 6.3,
+      "seconds": 6.1,
       "carried": 0
     },
     "teamtailor": {
       "boards": 3,
-      "jobs": 60,
+      "jobs": 53,
       "errors": [],
       "capped": [],
       "status": "complete",
-      "seconds": 6.3,
+      "seconds": 4.3,
       "carried": 0
     },
     "dvinci": {
       "boards": 1,
-      "jobs": 32,
+      "jobs": 35,
       "errors": [],
       "capped": [],
       "status": "complete",
-      "seconds": 2.0,
+      "seconds": 1.6,
       "carried": 0
     },
     "workday": {
       "boards": 20,
-      "jobs": 988,
+      "jobs": 977,
       "errors": [
         {
           "board": "hitachi",
           "error": "HTTP 429"
         },
         {
-          "board": "nvidia",
+          "board": "jj",
           "error": "HTTP 429"
         },
         {
@@ -140,12 +150,12 @@
         }
       ],
       "status": "partial",
-      "seconds": 253.5,
-      "carried": 438
+      "seconds": 252.4,
+      "carried": 444
     },
     "successfactors": {
       "boards": 6,
-      "jobs": 1292,
+      "jobs": 1296,
       "errors": [
         {
           "board": "jobs.bayer.com",
@@ -158,26 +168,22 @@
       ],
       "capped": [],
       "status": "partial",
-      "seconds": 67.6,
+      "seconds": 55.0,
       "carried": 78
     },
     "softgarden": {
       "boards": 1,
-      "jobs": 63,
+      "jobs": 65,
       "errors": [],
       "capped": [],
       "status": "complete",
-      "seconds": 1.1,
+      "seconds": 0.9,
       "carried": 0
     },
     "join": {
       "boards": 393,
-      "jobs": 143,
+      "jobs": 79,
       "errors": [
-        {
-          "board": "4mis",
-          "error": "no __NEXT_DATA__ on the page"
-        },
         {
           "board": "abrahams-gmbh",
           "error": "no __NEXT_DATA__ on the page"
@@ -191,15 +197,7 @@
           "error": "no __NEXT_DATA__ on the page"
         },
         {
-          "board": "adeal-systems",
-          "error": "no __NEXT_DATA__ on the page"
-        },
-        {
           "board": "admins4bit",
-          "error": "no __NEXT_DATA__ on the page"
-        },
-        {
-          "board": "adstrong",
           "error": "no __NEXT_DATA__ on the page"
         },
         {
@@ -215,15 +213,15 @@
           "error": "no __NEXT_DATA__ on the page"
         },
         {
+          "board": "aiptobiocom",
+          "error": "no __NEXT_DATA__ on the page"
+        },
+        {
           "board": "airsphere",
           "error": "no __NEXT_DATA__ on the page"
         },
         {
           "board": "aleno",
-          "error": "no __NEXT_DATA__ on the page"
-        },
-        {
-          "board": "allcom-online",
           "error": "no __NEXT_DATA__ on the page"
         },
         {
@@ -239,10 +237,6 @@
           "error": "no __NEXT_DATA__ on the page"
         },
         {
-          "board": "araneaconsult",
-          "error": "no __NEXT_DATA__ on the page"
-        },
-        {
           "board": "archtexx",
           "error": "no __NEXT_DATA__ on the page"
         },
@@ -255,23 +249,11 @@
           "error": "no __NEXT_DATA__ on the page"
         },
         {
-          "board": "authentic-network",
-          "error": "no __NEXT_DATA__ on the page"
-        },
-        {
-          "board": "auxiliusai",
-          "error": "no __NEXT_DATA__ on the page"
-        },
-        {
           "board": "backtrace",
           "error": "no __NEXT_DATA__ on the page"
         },
         {
           "board": "bb-hd",
-          "error": "no __NEXT_DATA__ on the page"
-        },
-        {
-          "board": "bbnv2com",
           "error": "no __NEXT_DATA__ on the page"
         },
         {
@@ -283,11 +265,15 @@
           "error": "no __NEXT_DATA__ on the page"
         },
         {
+          "board": "beckundco",
+          "error": "no __NEXT_DATA__ on the page"
+        },
+        {
           "board": "bemanyde",
           "error": "no __NEXT_DATA__ on the page"
         },
         {
-          "board": "bitquarter",
+          "board": "bizcon",
           "error": "no __NEXT_DATA__ on the page"
         },
         {
@@ -299,27 +285,11 @@
           "error": "no __NEXT_DATA__ on the page"
         },
         {
-          "board": "bodyfast",
-          "error": "no __NEXT_DATA__ on the page"
-        },
-        {
-          "board": "bridgerhq",
-          "error": "no __NEXT_DATA__ on the page"
-        },
-        {
           "board": "cantamen",
           "error": "no __NEXT_DATA__ on the page"
         },
         {
           "board": "cargovibede",
-          "error": "no __NEXT_DATA__ on the page"
-        },
-        {
-          "board": "cbxnet",
-          "error": "no __NEXT_DATA__ on the page"
-        },
-        {
-          "board": "celestecde",
           "error": "no __NEXT_DATA__ on the page"
         },
         {
@@ -331,7 +301,7 @@
           "error": "no __NEXT_DATA__ on the page"
         },
         {
-          "board": "clc-xinteg",
+          "board": "claimbuddy",
           "error": "no __NEXT_DATA__ on the page"
         },
         {
@@ -339,15 +309,11 @@
           "error": "no __NEXT_DATA__ on the page"
         },
         {
-          "board": "codeculture",
+          "board": "cloudworx",
           "error": "no __NEXT_DATA__ on the page"
         },
         {
           "board": "codeklarcom",
-          "error": "no __NEXT_DATA__ on the page"
-        },
-        {
-          "board": "codepipede",
           "error": "no __NEXT_DATA__ on the page"
         },
         {
@@ -371,10 +337,6 @@
           "error": "no __NEXT_DATA__ on the page"
         },
         {
-          "board": "contis-jobsde",
-          "error": "no __NEXT_DATA__ on the page"
-        },
-        {
           "board": "creativestyle",
           "error": "no __NEXT_DATA__ on the page"
         },
@@ -395,31 +357,11 @@
           "error": "no __NEXT_DATA__ on the page"
         },
         {
-          "board": "datenschutzexperte",
-          "error": "no __NEXT_DATA__ on the page"
-        },
-        {
-          "board": "deep-automation",
-          "error": "no __NEXT_DATA__ on the page"
-        },
-        {
-          "board": "depero",
-          "error": "no __NEXT_DATA__ on the page"
-        },
-        {
           "board": "diekemeyer",
           "error": "no __NEXT_DATA__ on the page"
         },
         {
-          "board": "digitaleformate",
-          "error": "no __NEXT_DATA__ on the page"
-        },
-        {
           "board": "digitalewegede",
-          "error": "no __NEXT_DATA__ on the page"
-        },
-        {
-          "board": "djiigade",
           "error": "no __NEXT_DATA__ on the page"
         },
         {
@@ -431,10 +373,6 @@
           "error": "no __NEXT_DATA__ on the page"
         },
         {
-          "board": "dtnetde",
-          "error": "no __NEXT_DATA__ on the page"
-        },
-        {
           "board": "dyve",
           "error": "no __NEXT_DATA__ on the page"
         },
@@ -443,11 +381,15 @@
           "error": "no __NEXT_DATA__ on the page"
         },
         {
-          "board": "eccenca",
+          "board": "ecenteu",
           "error": "no __NEXT_DATA__ on the page"
         },
         {
           "board": "ecs-gmbh",
+          "error": "no __NEXT_DATA__ on the page"
+        },
+        {
+          "board": "edtelligent",
           "error": "no __NEXT_DATA__ on the page"
         },
         {
@@ -459,7 +401,15 @@
           "error": "no __NEXT_DATA__ on the page"
         },
         {
+          "board": "ene-conde",
+          "error": "no __NEXT_DATA__ on the page"
+        },
+        {
           "board": "enterdata",
+          "error": "no __NEXT_DATA__ on the page"
+        },
+        {
+          "board": "entity-it",
           "error": "no __NEXT_DATA__ on the page"
         },
         {
@@ -467,19 +417,7 @@
           "error": "no __NEXT_DATA__ on the page"
         },
         {
-          "board": "epikur",
-          "error": "no __NEXT_DATA__ on the page"
-        },
-        {
           "board": "epos-cat",
-          "error": "no __NEXT_DATA__ on the page"
-        },
-        {
-          "board": "equimatchai",
-          "error": "no __NEXT_DATA__ on the page"
-        },
-        {
-          "board": "esveo",
           "error": "no __NEXT_DATA__ on the page"
         },
         {
@@ -487,19 +425,7 @@
           "error": "no __NEXT_DATA__ on the page"
         },
         {
-          "board": "exco",
-          "error": "no __NEXT_DATA__ on the page"
-        },
-        {
-          "board": "fal-schule",
-          "error": "no __NEXT_DATA__ on the page"
-        },
-        {
-          "board": "famegrowth",
-          "error": "no __NEXT_DATA__ on the page"
-        },
-        {
-          "board": "familie-redlich",
+          "board": "fairsource",
           "error": "no __NEXT_DATA__ on the page"
         },
         {
@@ -507,15 +433,7 @@
           "error": "no __NEXT_DATA__ on the page"
         },
         {
-          "board": "finovesta",
-          "error": "no __NEXT_DATA__ on the page"
-        },
-        {
           "board": "folivorasolutionscom",
-          "error": "no __NEXT_DATA__ on the page"
-        },
-        {
-          "board": "fortis-it",
           "error": "no __NEXT_DATA__ on the page"
         },
         {
@@ -527,14 +445,6 @@
           "error": "no __NEXT_DATA__ on the page"
         },
         {
-          "board": "gbd24",
-          "error": "no __NEXT_DATA__ on the page"
-        },
-        {
-          "board": "gcon",
-          "error": "no __NEXT_DATA__ on the page"
-        },
-        {
           "board": "genorayeurope",
           "error": "no __NEXT_DATA__ on the page"
         },
@@ -543,15 +453,7 @@
           "error": "no __NEXT_DATA__ on the page"
         },
         {
-          "board": "gironade",
-          "error": "no __NEXT_DATA__ on the page"
-        },
-        {
           "board": "git",
-          "error": "no __NEXT_DATA__ on the page"
-        },
-        {
-          "board": "gitsystems",
           "error": "no __NEXT_DATA__ on the page"
         },
         {
@@ -559,11 +461,15 @@
           "error": "no __NEXT_DATA__ on the page"
         },
         {
-          "board": "haas-sv",
+          "board": "gs-it-group",
           "error": "no __NEXT_DATA__ on the page"
         },
         {
           "board": "haeger-consulting",
+          "error": "no __NEXT_DATA__ on the page"
+        },
+        {
+          "board": "hainke",
           "error": "no __NEXT_DATA__ on the page"
         },
         {
@@ -579,10 +485,6 @@
           "error": "no __NEXT_DATA__ on the page"
         },
         {
-          "board": "hirsch-personalberatungde",
-          "error": "no __NEXT_DATA__ on the page"
-        },
-        {
           "board": "hivebuy",
           "error": "no __NEXT_DATA__ on the page"
         },
@@ -591,11 +493,11 @@
           "error": "no __NEXT_DATA__ on the page"
         },
         {
-          "board": "hoerpartner",
+          "board": "hornetsecurity",
           "error": "no __NEXT_DATA__ on the page"
         },
         {
-          "board": "hornetsecurity",
+          "board": "hubside",
           "error": "no __NEXT_DATA__ on the page"
         },
         {
@@ -603,7 +505,11 @@
           "error": "no __NEXT_DATA__ on the page"
         },
         {
-          "board": "idalabsde",
+          "board": "ibs-schreiber",
+          "error": "no __NEXT_DATA__ on the page"
+        },
+        {
+          "board": "ic-dn",
           "error": "no __NEXT_DATA__ on the page"
         },
         {
@@ -623,19 +529,15 @@
           "error": "no __NEXT_DATA__ on the page"
         },
         {
-          "board": "ion2s",
-          "error": "no __NEXT_DATA__ on the page"
-        },
-        {
-          "board": "iris-sport",
-          "error": "no __NEXT_DATA__ on the page"
-        },
-        {
-          "board": "irpd",
+          "board": "isatelematicsde",
           "error": "no __NEXT_DATA__ on the page"
         },
         {
           "board": "isento",
+          "error": "no __NEXT_DATA__ on the page"
+        },
+        {
+          "board": "it-experte-augsburg",
           "error": "no __NEXT_DATA__ on the page"
         },
         {
@@ -647,10 +549,6 @@
           "error": "no __NEXT_DATA__ on the page"
         },
         {
-          "board": "it-systemhaus",
-          "error": "no __NEXT_DATA__ on the page"
-        },
-        {
           "board": "ite-ms",
           "error": "no __NEXT_DATA__ on the page"
         },
@@ -659,11 +557,11 @@
           "error": "no __NEXT_DATA__ on the page"
         },
         {
-          "board": "itmt-gmbh",
+          "board": "ittm-solutions",
           "error": "no __NEXT_DATA__ on the page"
         },
         {
-          "board": "ittm-solutions",
+          "board": "jaykay-sport",
           "error": "no __NEXT_DATA__ on the page"
         },
         {
@@ -675,15 +573,11 @@
           "error": "no __NEXT_DATA__ on the page"
         },
         {
-          "board": "kdv-dt",
+          "board": "keysolution-it",
           "error": "no __NEXT_DATA__ on the page"
         },
         {
           "board": "kigen-it",
-          "error": "no __NEXT_DATA__ on the page"
-        },
-        {
-          "board": "knowmates",
           "error": "no __NEXT_DATA__ on the page"
         },
         {
@@ -699,7 +593,7 @@
           "error": "no __NEXT_DATA__ on the page"
         },
         {
-          "board": "ktel",
+          "board": "krallmannag",
           "error": "no __NEXT_DATA__ on the page"
         },
         {
@@ -711,35 +605,11 @@
           "error": "no __NEXT_DATA__ on the page"
         },
         {
-          "board": "l3montree",
-          "error": "no __NEXT_DATA__ on the page"
-        },
-        {
-          "board": "labs",
-          "error": "no __NEXT_DATA__ on the page"
-        },
-        {
-          "board": "langlauf",
-          "error": "no __NEXT_DATA__ on the page"
-        },
-        {
-          "board": "lanos",
-          "error": "no __NEXT_DATA__ on the page"
-        },
-        {
           "board": "lap4worx",
           "error": "no __NEXT_DATA__ on the page"
         },
         {
-          "board": "leanio",
-          "error": "no __NEXT_DATA__ on the page"
-        },
-        {
           "board": "lecare",
-          "error": "no __NEXT_DATA__ on the page"
-        },
-        {
-          "board": "levelbuild",
           "error": "no __NEXT_DATA__ on the page"
         },
         {
@@ -751,15 +621,7 @@
           "error": "no __NEXT_DATA__ on the page"
         },
         {
-          "board": "liloplus",
-          "error": "no __NEXT_DATA__ on the page"
-        },
-        {
           "board": "limebit",
-          "error": "no __NEXT_DATA__ on the page"
-        },
-        {
-          "board": "linopro",
           "error": "no __NEXT_DATA__ on the page"
         },
         {
@@ -775,11 +637,11 @@
           "error": "no __NEXT_DATA__ on the page"
         },
         {
-          "board": "maximaldental",
+          "board": "machineering1",
           "error": "no __NEXT_DATA__ on the page"
         },
         {
-          "board": "maxit4u",
+          "board": "maximaldental",
           "error": "no __NEXT_DATA__ on the page"
         },
         {
@@ -791,7 +653,7 @@
           "error": "no __NEXT_DATA__ on the page"
         },
         {
-          "board": "medsolvede",
+          "board": "megadev",
           "error": "no __NEXT_DATA__ on the page"
         },
         {
@@ -807,11 +669,7 @@
           "error": "no __NEXT_DATA__ on the page"
         },
         {
-          "board": "mh-software",
-          "error": "no __NEXT_DATA__ on the page"
-        },
-        {
-          "board": "michelscom-gmbh",
+          "board": "metzner",
           "error": "no __NEXT_DATA__ on the page"
         },
         {
@@ -831,19 +689,11 @@
           "error": "no __NEXT_DATA__ on the page"
         },
         {
-          "board": "nafconde",
-          "error": "no __NEXT_DATA__ on the page"
-        },
-        {
           "board": "ncp-ecom",
           "error": "no __NEXT_DATA__ on the page"
         },
         {
           "board": "neocosmo",
-          "error": "no __NEXT_DATA__ on the page"
-        },
-        {
-          "board": "neolaai",
           "error": "no __NEXT_DATA__ on the page"
         },
         {
@@ -863,15 +713,15 @@
           "error": "no __NEXT_DATA__ on the page"
         },
         {
-          "board": "netzpulsen",
-          "error": "no __NEXT_DATA__ on the page"
-        },
-        {
           "board": "netzwerkergroup",
           "error": "no __NEXT_DATA__ on the page"
         },
         {
           "board": "nexowarecom",
+          "error": "no __NEXT_DATA__ on the page"
+        },
+        {
+          "board": "nextadocom",
           "error": "no __NEXT_DATA__ on the page"
         },
         {
@@ -883,14 +733,6 @@
           "error": "no __NEXT_DATA__ on the page"
         },
         {
-          "board": "notarpartnerde",
-          "error": "no __NEXT_DATA__ on the page"
-        },
-        {
-          "board": "nothegger",
-          "error": "no __NEXT_DATA__ on the page"
-        },
-        {
           "board": "nscon",
           "error": "no __NEXT_DATA__ on the page"
         },
@@ -899,27 +741,11 @@
           "error": "no __NEXT_DATA__ on the page"
         },
         {
-          "board": "ockarat",
-          "error": "no __NEXT_DATA__ on the page"
-        },
-        {
-          "board": "odacovade",
-          "error": "no __NEXT_DATA__ on the page"
-        },
-        {
           "board": "okmdetectors",
           "error": "no __NEXT_DATA__ on the page"
         },
         {
           "board": "olede",
-          "error": "no __NEXT_DATA__ on the page"
-        },
-        {
-          "board": "on",
-          "error": "no __NEXT_DATA__ on the page"
-        },
-        {
-          "board": "openpromos",
           "error": "no __NEXT_DATA__ on the page"
         },
         {
@@ -959,23 +785,15 @@
           "error": "no __NEXT_DATA__ on the page"
         },
         {
-          "board": "pflegehelden",
-          "error": "no __NEXT_DATA__ on the page"
-        },
-        {
           "board": "pheenetz",
           "error": "no __NEXT_DATA__ on the page"
         },
         {
-          "board": "plutex",
+          "board": "premergency",
           "error": "no __NEXT_DATA__ on the page"
         },
         {
-          "board": "processand",
-          "error": "no __NEXT_DATA__ on the page"
-        },
-        {
-          "board": "proechel",
+          "board": "pro-controlcomhk",
           "error": "no __NEXT_DATA__ on the page"
         },
         {
@@ -983,31 +801,11 @@
           "error": "no __NEXT_DATA__ on the page"
         },
         {
-          "board": "protectone",
-          "error": "no __NEXT_DATA__ on the page"
-        },
-        {
-          "board": "protofycom",
-          "error": "no __NEXT_DATA__ on the page"
-        },
-        {
-          "board": "proway",
-          "error": "no __NEXT_DATA__ on the page"
-        },
-        {
           "board": "q-perior",
           "error": "no __NEXT_DATA__ on the page"
         },
         {
-          "board": "region10",
-          "error": "no __NEXT_DATA__ on the page"
-        },
-        {
           "board": "revoic",
-          "error": "no __NEXT_DATA__ on the page"
-        },
-        {
-          "board": "rhebo",
           "error": "no __NEXT_DATA__ on the page"
         },
         {
@@ -1019,14 +817,6 @@
           "error": "no __NEXT_DATA__ on the page"
         },
         {
-          "board": "rothenburg",
-          "error": "no __NEXT_DATA__ on the page"
-        },
-        {
-          "board": "rumex-gmbh",
-          "error": "no __NEXT_DATA__ on the page"
-        },
-        {
           "board": "ruthardt",
           "error": "Client error '404 Not Found' for url 'https://join.com/companies/ruthardt'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404"
         },
@@ -1035,15 +825,7 @@
           "error": "no __NEXT_DATA__ on the page"
         },
         {
-          "board": "sambus",
-          "error": "no __NEXT_DATA__ on the page"
-        },
-        {
           "board": "sapplier",
-          "error": "no __NEXT_DATA__ on the page"
-        },
-        {
-          "board": "sbitag20",
           "error": "no __NEXT_DATA__ on the page"
         },
         {
@@ -1051,11 +833,15 @@
           "error": "no __NEXT_DATA__ on the page"
         },
         {
-          "board": "schappach",
+          "board": "scalirode",
           "error": "no __NEXT_DATA__ on the page"
         },
         {
-          "board": "schwapecom",
+          "board": "scb",
+          "error": "no __NEXT_DATA__ on the page"
+        },
+        {
+          "board": "sdv-studios",
           "error": "no __NEXT_DATA__ on the page"
         },
         {
@@ -1072,14 +858,6 @@
         },
         {
           "board": "sightwiseai",
-          "error": "no __NEXT_DATA__ on the page"
-        },
-        {
-          "board": "sizzlebrothers",
-          "error": "no __NEXT_DATA__ on the page"
-        },
-        {
-          "board": "skouts",
           "error": "no __NEXT_DATA__ on the page"
         },
         {
@@ -1103,23 +881,15 @@
           "error": "no __NEXT_DATA__ on the page"
         },
         {
-          "board": "solvi",
-          "error": "no __NEXT_DATA__ on the page"
-        },
-        {
           "board": "sphere-energy",
           "error": "no __NEXT_DATA__ on the page"
         },
         {
-          "board": "spotixxcom",
+          "board": "stakingfacilitiescom",
           "error": "no __NEXT_DATA__ on the page"
         },
         {
           "board": "startsteps",
-          "error": "no __NEXT_DATA__ on the page"
-        },
-        {
-          "board": "stefanmuellerai",
           "error": "no __NEXT_DATA__ on the page"
         },
         {
@@ -1147,35 +917,15 @@
           "error": "no __NEXT_DATA__ on the page"
         },
         {
-          "board": "tal",
+          "board": "systavo",
           "error": "no __NEXT_DATA__ on the page"
         },
         {
-          "board": "talents2germany",
-          "error": "no __NEXT_DATA__ on the page"
-        },
-        {
-          "board": "tarebasecom",
-          "error": "no __NEXT_DATA__ on the page"
-        },
-        {
-          "board": "tec2date",
-          "error": "no __NEXT_DATA__ on the page"
-        },
-        {
-          "board": "tecracer",
-          "error": "no __NEXT_DATA__ on the page"
-        },
-        {
-          "board": "telecomputer",
+          "board": "tekkmindscom",
           "error": "no __NEXT_DATA__ on the page"
         },
         {
           "board": "tenmedia",
-          "error": "no __NEXT_DATA__ on the page"
-        },
-        {
-          "board": "teqyard",
           "error": "no __NEXT_DATA__ on the page"
         },
         {
@@ -1187,18 +937,6 @@
           "error": "no __NEXT_DATA__ on the page"
         },
         {
-          "board": "tilko-wlan",
-          "error": "no __NEXT_DATA__ on the page"
-        },
-        {
-          "board": "timbertom",
-          "error": "no __NEXT_DATA__ on the page"
-        },
-        {
-          "board": "togrund",
-          "error": "no __NEXT_DATA__ on the page"
-        },
-        {
           "board": "towa",
           "error": "no __NEXT_DATA__ on the page"
         },
@@ -1207,15 +945,7 @@
           "error": "no __NEXT_DATA__ on the page"
         },
         {
-          "board": "traze-hrcom",
-          "error": "no __NEXT_DATA__ on the page"
-        },
-        {
           "board": "tutorize",
-          "error": "no __NEXT_DATA__ on the page"
-        },
-        {
-          "board": "typusai",
           "error": "no __NEXT_DATA__ on the page"
         },
         {
@@ -1223,7 +953,11 @@
           "error": "no __NEXT_DATA__ on the page"
         },
         {
-          "board": "unigy",
+          "board": "uniqbit",
+          "error": "no __NEXT_DATA__ on the page"
+        },
+        {
+          "board": "v-office",
           "error": "no __NEXT_DATA__ on the page"
         },
         {
@@ -1231,11 +965,7 @@
           "error": "no __NEXT_DATA__ on the page"
         },
         {
-          "board": "variantseccom",
-          "error": "no __NEXT_DATA__ on the page"
-        },
-        {
-          "board": "verlagshaus-stopfer",
+          "board": "verlagshaus-stopferde",
           "error": "no __NEXT_DATA__ on the page"
         },
         {
@@ -1243,19 +973,19 @@
           "error": "no __NEXT_DATA__ on the page"
         },
         {
-          "board": "visualistik",
+          "board": "videoclinic",
           "error": "no __NEXT_DATA__ on the page"
         },
         {
-          "board": "vtnetzwelt",
-          "error": "no __NEXT_DATA__ on the page"
-        },
-        {
-          "board": "wartmann-siebdruck",
+          "board": "virtusan",
           "error": "no __NEXT_DATA__ on the page"
         },
         {
           "board": "we-help-solutionscom",
+          "error": "no __NEXT_DATA__ on the page"
+        },
+        {
+          "board": "wealthapi",
           "error": "no __NEXT_DATA__ on the page"
         },
         {
@@ -1275,10 +1005,6 @@
           "error": "no __NEXT_DATA__ on the page"
         },
         {
-          "board": "workinleimende",
-          "error": "no __NEXT_DATA__ on the page"
-        },
-        {
           "board": "worldwideplacementlimitedcouk",
           "error": "Client error '404 Not Found' for url 'https://join.com/companies/worldwideplacementlimitedcouk'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404"
         },
@@ -1287,15 +1013,11 @@
           "error": "no __NEXT_DATA__ on the page"
         },
         {
-          "board": "yambs",
+          "board": "yekta-it",
           "error": "no __NEXT_DATA__ on the page"
         },
         {
           "board": "zimmer-it-com",
-          "error": "no __NEXT_DATA__ on the page"
-        },
-        {
-          "board": "zirkel8de",
           "error": "no __NEXT_DATA__ on the page"
         },
         {
@@ -1305,8 +1027,8 @@
       ],
       "capped": [],
       "status": "partial",
-      "seconds": 220.6,
-      "carried": 220
+      "seconds": 211.1,
+      "carried": 284
     }
   }
 }
