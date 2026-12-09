@@ -1,27 +1,22 @@
 {
-  "generated_at": "2026-12-08T15:27:32Z",
-  "total_jobs": 15549,
-  "collected": 13291,
-  "carried": 2278,
-  "duplicates_removed": 20,
+  "generated_at": "2026-12-09T17:53:10Z",
+  "total_jobs": 15583,
+  "collected": 15062,
+  "carried": 698,
+  "duplicates_removed": 177,
   "sources": {
     "arbeitnow": {
       "boards": 1,
-      "jobs": 0,
-      "errors": [
-        {
-          "board": "arbeitnow",
-          "error": "HTTP 429"
-        }
-      ],
+      "jobs": 1719,
+      "errors": [],
       "capped": [],
-      "status": "failed",
-      "seconds": 21.8,
-      "carried": 1581
+      "status": "complete",
+      "seconds": 63.7,
+      "carried": 0
     },
     "bundesagentur": {
       "boards": 1,
-      "jobs": 4552,
+      "jobs": 4568,
       "errors": [],
       "capped": [
         {
@@ -30,12 +25,12 @@
         }
       ],
       "status": "partial",
-      "seconds": 52.3,
+      "seconds": 61.2,
       "carried": 0
     },
     "greenhouse": {
       "boards": 35,
-      "jobs": 903,
+      "jobs": 892,
       "errors": [
         {
           "board": "getyourguide",
@@ -44,66 +39,66 @@
       ],
       "capped": [],
       "status": "partial",
-      "seconds": 39.8,
+      "seconds": 34.1,
       "carried": 0
     },
     "ashby": {
       "boards": 28,
-      "jobs": 511,
+      "jobs": 505,
       "errors": [],
       "capped": [],
       "status": "complete",
-      "seconds": 20.6,
+      "seconds": 19.6,
       "carried": 0
     },
     "smartrecruiters": {
       "boards": 35,
-      "jobs": 4154,
+      "jobs": 4220,
       "errors": [],
       "capped": [],
       "status": "complete",
-      "seconds": 169.4,
+      "seconds": 176.4,
       "carried": 0
     },
     "lever": {
       "boards": 6,
-      "jobs": 103,
+      "jobs": 104,
       "errors": [],
       "capped": [],
       "status": "complete",
-      "seconds": 60.2,
+      "seconds": 11.3,
       "carried": 0
     },
     "personio": {
       "boards": 6,
-      "jobs": 294,
+      "jobs": 292,
       "errors": [],
       "capped": [],
       "status": "complete",
-      "seconds": 6.9,
+      "seconds": 4.7,
       "carried": 0
     },
     "recruitee": {
       "boards": 5,
-      "jobs": 168,
+      "jobs": 166,
       "errors": [],
       "capped": [],
       "status": "complete",
-      "seconds": 5.9,
+      "seconds": 5.8,
       "carried": 0
     },
     "teamtailor": {
       "boards": 3,
-      "jobs": 54,
+      "jobs": 45,
       "errors": [],
       "capped": [],
       "status": "complete",
-      "seconds": 4.3,
+      "seconds": 4.8,
       "carried": 0
     },
     "dvinci": {
       "boards": 1,
-      "jobs": 35,
+      "jobs": 36,
       "errors": [],
       "capped": [],
       "status": "complete",
@@ -112,7 +107,7 @@
     },
     "workday": {
       "boards": 20,
-      "jobs": 1154,
+      "jobs": 1146,
       "errors": [
         {
           "board": "hitachi",
@@ -130,12 +125,12 @@
         }
       ],
       "status": "partial",
-      "seconds": 264.9,
-      "carried": 256
+      "seconds": 280.8,
+      "carried": 257
     },
     "successfactors": {
       "boards": 6,
-      "jobs": 1297,
+      "jobs": 1303,
       "errors": [
         {
           "board": "jobs.bayer.com",
@@ -148,7 +143,7 @@
       ],
       "capped": [],
       "status": "partial",
-      "seconds": 55.2,
+      "seconds": 67.4,
       "carried": 78
     },
     "softgarden": {
@@ -157,7 +152,7 @@
       "errors": [],
       "capped": [],
       "status": "complete",
-      "seconds": 1.1,
+      "seconds": 1.2,
       "carried": 0
     },
     "join": {
@@ -1706,7 +1701,7 @@
         },
         {
           "board": "worldwideplacementlimitedcouk",
-          "error": "Client error '404 Not Found' for url 'https://join.com/companies/worldwideplacementlimitedcouk'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404"
+          "error": "no __NEXT_DATA__ on the page"
         },
         {
           "board": "wuraventa",
@@ -1739,7 +1734,7 @@
       ],
       "capped": [],
       "status": "failed",
-      "seconds": 213.8,
+      "seconds": 238.4,
       "carried": 363
     }
   }
