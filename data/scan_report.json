@@ -1,22 +1,27 @@
 {
-  "generated_at": "2026-12-16T00:18:42Z",
-  "total_jobs": 15252,
-  "collected": 14791,
-  "carried": 557,
-  "duplicates_removed": 96,
+  "generated_at": "2026-12-16T15:21:02Z",
+  "total_jobs": 15228,
+  "collected": 13259,
+  "carried": 1986,
+  "duplicates_removed": 17,
   "sources": {
     "arbeitnow": {
       "boards": 1,
-      "jobs": 1395,
-      "errors": [],
+      "jobs": 0,
+      "errors": [
+        {
+          "board": "arbeitnow",
+          "error": "HTTP 429"
+        }
+      ],
       "capped": [],
-      "status": "complete",
-      "seconds": 28.0,
-      "carried": 0
+      "status": "failed",
+      "seconds": 23.6,
+      "carried": 1318
     },
     "bundesagentur": {
       "boards": 1,
-      "jobs": 4549,
+      "jobs": 4559,
       "errors": [],
       "capped": [
         {
@@ -25,12 +30,12 @@
         }
       ],
       "status": "partial",
-      "seconds": 50.6,
+      "seconds": 60.3,
       "carried": 0
     },
     "greenhouse": {
       "boards": 35,
-      "jobs": 894,
+      "jobs": 887,
       "errors": [
         {
           "board": "getyourguide",
@@ -39,52 +44,52 @@
       ],
       "capped": [],
       "status": "partial",
-      "seconds": 36.2,
+      "seconds": 40.9,
       "carried": 0
     },
     "ashby": {
       "boards": 28,
-      "jobs": 483,
+      "jobs": 472,
       "errors": [],
       "capped": [],
       "status": "complete",
-      "seconds": 18.1,
+      "seconds": 20.6,
       "carried": 0
     },
     "smartrecruiters": {
       "boards": 35,
-      "jobs": 4249,
+      "jobs": 4227,
       "errors": [],
       "capped": [],
       "status": "complete",
-      "seconds": 133.5,
+      "seconds": 153.1,
       "carried": 0
     },
     "lever": {
       "boards": 6,
-      "jobs": 111,
+      "jobs": 112,
       "errors": [],
       "capped": [],
       "status": "complete",
-      "seconds": 19.0,
+      "seconds": 75.1,
       "carried": 0
     },
     "personio": {
       "boards": 6,
-      "jobs": 289,
+      "jobs": 284,
       "errors": [],
       "capped": [],
       "status": "complete",
-      "seconds": 4.4,
+      "seconds": 5.9,
       "carried": 0
     },
     "recruitee": {
       "boards": 5,
-      "jobs": 168,
+      "jobs": 171,
       "errors": [],
       "capped": [],
       "status": "complete",
-      "seconds": 5.5,
+      "seconds": 8.5,
       "carried": 0
     },
     "teamtailor": {
@@ -93,24 +98,28 @@
       "errors": [],
       "capped": [],
       "status": "complete",
-      "seconds": 3.5,
+      "seconds": 5.0,
       "carried": 0
     },
     "dvinci": {
       "boards": 1,
-      "jobs": 33,
+      "jobs": 35,
       "errors": [],
       "capped": [],
       "status": "complete",
-      "seconds": 1.7,
+      "seconds": 2.2,
       "carried": 0
     },
     "workday": {
       "boards": 20,
-      "jobs": 1211,
+      "jobs": 1099,
       "errors": [
         {
-          "board": "thermofisher",
+          "board": "hitachi",
+          "error": "HTTP 429"
+        },
+        {
+          "board": "csl",
           "error": "HTTP 429"
         }
       ],
@@ -121,12 +130,12 @@
         }
       ],
       "status": "partial",
-      "seconds": 183.1,
-      "carried": 116
+      "seconds": 201.7,
+      "carried": 227
     },
     "successfactors": {
       "boards": 6,
-      "jobs": 1302,
+      "jobs": 1305,
       "errors": [
         {
           "board": "jobs.bayer.com",
@@ -139,16 +148,16 @@
       ],
       "capped": [],
       "status": "partial",
-      "seconds": 54.3,
+      "seconds": 71.0,
       "carried": 78
     },
     "softgarden": {
       "boards": 1,
-      "jobs": 64,
+      "jobs": 65,
       "errors": [],
       "capped": [],
       "status": "complete",
-      "seconds": 0.9,
+      "seconds": 1.1,
       "carried": 0
     },
     "join": {
@@ -1730,7 +1739,7 @@
       ],
       "capped": [],
       "status": "failed",
-      "seconds": 211.7,
+      "seconds": 218.5,
       "carried": 363
     }
   }
