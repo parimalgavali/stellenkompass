@@ -1,27 +1,22 @@
 {
-  "generated_at": "2026-12-25T11:29:09Z",
-  "total_jobs": 15562,
-  "collected": 13779,
-  "carried": 1804,
-  "duplicates_removed": 21,
+  "generated_at": "2026-12-26T10:56:19Z",
+  "total_jobs": 15282,
+  "collected": 14043,
+  "carried": 1326,
+  "duplicates_removed": 87,
   "sources": {
     "arbeitnow": {
       "boards": 1,
-      "jobs": 0,
-      "errors": [
-        {
-          "board": "arbeitnow",
-          "error": "HTTP 429"
-        }
-      ],
+      "jobs": 1116,
+      "errors": [],
       "capped": [],
-      "status": "failed",
-      "seconds": 20.7,
-      "carried": 1335
+      "status": "complete",
+      "seconds": 33.3,
+      "carried": 0
     },
     "bundesagentur": {
       "boards": 1,
-      "jobs": 4615,
+      "jobs": 4620,
       "errors": [],
       "capped": [
         {
@@ -30,7 +25,7 @@
         }
       ],
       "status": "partial",
-      "seconds": 60.7,
+      "seconds": 51.4,
       "carried": 0
     },
     "greenhouse": {
@@ -44,7 +39,7 @@
       ],
       "capped": [],
       "status": "partial",
-      "seconds": 33.7,
+      "seconds": 34.9,
       "carried": 0
     },
     "ashby": {
@@ -53,7 +48,7 @@
       "errors": [],
       "capped": [],
       "status": "complete",
-      "seconds": 19.1,
+      "seconds": 19.0,
       "carried": 0
     },
     "smartrecruiters": {
@@ -62,7 +57,7 @@
       "errors": [],
       "capped": [],
       "status": "complete",
-      "seconds": 50.6,
+      "seconds": 46.0,
       "carried": 0
     },
     "lever": {
@@ -71,7 +66,7 @@
       "errors": [],
       "capped": [],
       "status": "complete",
-      "seconds": 38.5,
+      "seconds": 27.2,
       "carried": 0
     },
     "personio": {
@@ -80,7 +75,7 @@
       "errors": [],
       "capped": [],
       "status": "complete",
-      "seconds": 4.7,
+      "seconds": 5.7,
       "carried": 0
     },
     "recruitee": {
@@ -89,7 +84,7 @@
       "errors": [],
       "capped": [],
       "status": "complete",
-      "seconds": 5.9,
+      "seconds": 6.4,
       "carried": 0
     },
     "teamtailor": {
@@ -98,21 +93,21 @@
       "errors": [],
       "capped": [],
       "status": "complete",
-      "seconds": 4.4,
+      "seconds": 4.1,
       "carried": 0
     },
     "dvinci": {
       "boards": 1,
-      "jobs": 45,
+      "jobs": 44,
       "errors": [],
       "capped": [],
       "status": "complete",
-      "seconds": 1.9,
+      "seconds": 1.7,
       "carried": 0
     },
     "workday": {
       "boards": 20,
-      "jobs": 1369,
+      "jobs": 1371,
       "errors": [],
       "capped": [
         {
@@ -121,13 +116,21 @@
         }
       ],
       "status": "partial",
-      "seconds": 234.6,
-      "carried": 28
+      "seconds": 213.5,
+      "carried": 27
     },
     "successfactors": {
       "boards": 6,
-      "jobs": 1397,
+      "jobs": 539,
       "errors": [
+        {
+          "board": "jobs.fraunhofer.de",
+          "error": "timed out"
+        },
+        {
+          "board": "jobs.schaeffler.com",
+          "error": "timed out"
+        },
         {
           "board": "jobs.bayer.com",
           "error": "Client error '404 Not Found' for url 'https://jobs.bayer.com/tile-search-results/?q=&optionsFacetsDD_country=DE&startrow=0'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTT"
@@ -135,12 +138,16 @@
         {
           "board": "careers.eon.com",
           "error": "Client error '403 Forbidden' for url 'https://careers.eon.com/tile-search-results/?q=&optionsFacetsDD_country=DE&startrow=0'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HT"
+        },
+        {
+          "board": "jobs.rwe.com",
+          "error": "timed out"
         }
       ],
       "capped": [],
       "status": "partial",
-      "seconds": 72.1,
-      "carried": 78
+      "seconds": 421.8,
+      "carried": 936
     },
     "softgarden": {
       "boards": 1,
@@ -148,7 +155,7 @@
       "errors": [],
       "capped": [],
       "status": "complete",
-      "seconds": 1.2,
+      "seconds": 1.0,
       "carried": 0
     },
     "join": {
@@ -813,7 +820,7 @@
         },
         {
           "board": "isatelematicsde",
-          "error": "no __NEXT_DATA__ on the page"
+          "error": "Client error '410 Gone' for url 'https://join.com/companies/isatelematicsde'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/410"
         },
         {
           "board": "isax",
@@ -1730,7 +1737,7 @@
       ],
       "capped": [],
       "status": "failed",
-      "seconds": 207.9,
+      "seconds": 207.3,
       "carried": 363
     }
   }
