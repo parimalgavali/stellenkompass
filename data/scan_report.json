@@ -1,22 +1,22 @@
 {
-  "generated_at": "2026-12-26T10:56:19Z",
-  "total_jobs": 15282,
-  "collected": 14043,
-  "carried": 1326,
-  "duplicates_removed": 87,
+  "generated_at": "2026-12-27T11:07:15Z",
+  "total_jobs": 15275,
+  "collected": 14726,
+  "carried": 627,
+  "duplicates_removed": 78,
   "sources": {
     "arbeitnow": {
       "boards": 1,
-      "jobs": 1116,
+      "jobs": 1109,
       "errors": [],
       "capped": [],
       "status": "complete",
-      "seconds": 33.3,
+      "seconds": 35.0,
       "carried": 0
     },
     "bundesagentur": {
       "boards": 1,
-      "jobs": 4620,
+      "jobs": 4612,
       "errors": [],
       "capped": [
         {
@@ -25,7 +25,7 @@
         }
       ],
       "status": "partial",
-      "seconds": 51.4,
+      "seconds": 60.5,
       "carried": 0
     },
     "greenhouse": {
@@ -39,7 +39,7 @@
       ],
       "capped": [],
       "status": "partial",
-      "seconds": 34.9,
+      "seconds": 33.5,
       "carried": 0
     },
     "ashby": {
@@ -48,16 +48,16 @@
       "errors": [],
       "capped": [],
       "status": "complete",
-      "seconds": 19.0,
+      "seconds": 18.9,
       "carried": 0
     },
     "smartrecruiters": {
       "boards": 35,
-      "jobs": 4341,
+      "jobs": 4340,
       "errors": [],
       "capped": [],
       "status": "complete",
-      "seconds": 46.0,
+      "seconds": 51.6,
       "carried": 0
     },
     "lever": {
@@ -66,7 +66,7 @@
       "errors": [],
       "capped": [],
       "status": "complete",
-      "seconds": 27.2,
+      "seconds": 17.3,
       "carried": 0
     },
     "personio": {
@@ -75,7 +75,7 @@
       "errors": [],
       "capped": [],
       "status": "complete",
-      "seconds": 5.7,
+      "seconds": 6.6,
       "carried": 0
     },
     "recruitee": {
@@ -84,7 +84,7 @@
       "errors": [],
       "capped": [],
       "status": "complete",
-      "seconds": 6.4,
+      "seconds": 6.5,
       "carried": 0
     },
     "teamtailor": {
@@ -93,7 +93,7 @@
       "errors": [],
       "capped": [],
       "status": "complete",
-      "seconds": 4.1,
+      "seconds": 4.9,
       "carried": 0
     },
     "dvinci": {
@@ -102,13 +102,30 @@
       "errors": [],
       "capped": [],
       "status": "complete",
-      "seconds": 1.7,
+      "seconds": 2.0,
       "carried": 0
     },
     "workday": {
       "boards": 20,
-      "jobs": 1371,
-      "errors": [],
+      "jobs": 1212,
+      "errors": [
+        {
+          "board": "csl",
+          "error": "HTTP 429"
+        },
+        {
+          "board": "thermofisher",
+          "error": "HTTP 429"
+        },
+        {
+          "board": "alcon",
+          "error": "HTTP 429"
+        },
+        {
+          "board": "msd",
+          "error": "HTTP 429"
+        }
+      ],
       "capped": [
         {
           "board": "roche",
@@ -116,21 +133,13 @@
         }
       ],
       "status": "partial",
-      "seconds": 213.5,
-      "carried": 27
+      "seconds": 244.5,
+      "carried": 186
     },
     "successfactors": {
       "boards": 6,
-      "jobs": 539,
+      "jobs": 1397,
       "errors": [
-        {
-          "board": "jobs.fraunhofer.de",
-          "error": "timed out"
-        },
-        {
-          "board": "jobs.schaeffler.com",
-          "error": "timed out"
-        },
         {
           "board": "jobs.bayer.com",
           "error": "Client error '404 Not Found' for url 'https://jobs.bayer.com/tile-search-results/?q=&optionsFacetsDD_country=DE&startrow=0'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTT"
@@ -138,16 +147,12 @@
         {
           "board": "careers.eon.com",
           "error": "Client error '403 Forbidden' for url 'https://careers.eon.com/tile-search-results/?q=&optionsFacetsDD_country=DE&startrow=0'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HT"
-        },
-        {
-          "board": "jobs.rwe.com",
-          "error": "timed out"
         }
       ],
       "capped": [],
       "status": "partial",
-      "seconds": 421.8,
-      "carried": 936
+      "seconds": 70.8,
+      "carried": 78
     },
     "softgarden": {
       "boards": 1,
@@ -155,7 +160,7 @@
       "errors": [],
       "capped": [],
       "status": "complete",
-      "seconds": 1.0,
+      "seconds": 1.3,
       "carried": 0
     },
     "join": {
@@ -1737,7 +1742,7 @@
       ],
       "capped": [],
       "status": "failed",
-      "seconds": 207.3,
+      "seconds": 206.5,
       "carried": 363
     }
   }
