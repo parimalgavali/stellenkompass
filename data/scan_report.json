@@ -1,27 +1,22 @@
 {
-  "generated_at": "2026-12-29T12:26:30Z",
-  "total_jobs": 15232,
-  "collected": 13799,
-  "carried": 1453,
-  "duplicates_removed": 20,
+  "generated_at": "2026-12-30T11:49:50Z",
+  "total_jobs": 15072,
+  "collected": 14631,
+  "carried": 627,
+  "duplicates_removed": 186,
   "sources": {
     "arbeitnow": {
       "boards": 1,
-      "jobs": 0,
-      "errors": [
-        {
-          "board": "arbeitnow",
-          "error": "HTTP 429"
-        }
-      ],
+      "jobs": 977,
+      "errors": [],
       "capped": [],
-      "status": "failed",
-      "seconds": 21.5,
-      "carried": 986
+      "status": "complete",
+      "seconds": 25.9,
+      "carried": 0
     },
     "bundesagentur": {
       "boards": 1,
-      "jobs": 4624,
+      "jobs": 4622,
       "errors": [],
       "capped": [
         {
@@ -30,12 +25,12 @@
         }
       ],
       "status": "partial",
-      "seconds": 58.2,
+      "seconds": 51.4,
       "carried": 0
     },
     "greenhouse": {
       "boards": 35,
-      "jobs": 882,
+      "jobs": 887,
       "errors": [
         {
           "board": "getyourguide",
@@ -44,25 +39,25 @@
       ],
       "capped": [],
       "status": "partial",
-      "seconds": 40.9,
+      "seconds": 34.7,
       "carried": 0
     },
     "ashby": {
       "boards": 28,
-      "jobs": 463,
+      "jobs": 462,
       "errors": [],
       "capped": [],
       "status": "complete",
-      "seconds": 21.0,
+      "seconds": 18.8,
       "carried": 0
     },
     "smartrecruiters": {
       "boards": 35,
-      "jobs": 4334,
+      "jobs": 4346,
       "errors": [],
       "capped": [],
       "status": "complete",
-      "seconds": 56.0,
+      "seconds": 112.6,
       "carried": 0
     },
     "lever": {
@@ -71,16 +66,16 @@
       "errors": [],
       "capped": [],
       "status": "complete",
-      "seconds": 10.8,
+      "seconds": 14.9,
       "carried": 0
     },
     "personio": {
       "boards": 6,
-      "jobs": 287,
+      "jobs": 288,
       "errors": [],
       "capped": [],
       "status": "complete",
-      "seconds": 6.7,
+      "seconds": 5.6,
       "carried": 0
     },
     "recruitee": {
@@ -89,7 +84,7 @@
       "errors": [],
       "capped": [],
       "status": "complete",
-      "seconds": 8.2,
+      "seconds": 5.8,
       "carried": 0
     },
     "teamtailor": {
@@ -98,7 +93,7 @@
       "errors": [],
       "capped": [],
       "status": "complete",
-      "seconds": 4.8,
+      "seconds": 4.1,
       "carried": 0
     },
     "dvinci": {
@@ -107,13 +102,38 @@
       "errors": [],
       "capped": [],
       "status": "complete",
-      "seconds": 2.1,
+      "seconds": 1.8,
       "carried": 0
     },
     "workday": {
       "boards": 20,
-      "jobs": 1380,
-      "errors": [],
+      "jobs": 1220,
+      "errors": [
+        {
+          "board": "nvidia",
+          "error": "HTTP 429"
+        },
+        {
+          "board": "logitech",
+          "error": "HTTP 429"
+        },
+        {
+          "board": "csl",
+          "error": "HTTP 429"
+        },
+        {
+          "board": "thermofisher",
+          "error": "HTTP 429"
+        },
+        {
+          "board": "alcon",
+          "error": "HTTP 429"
+        },
+        {
+          "board": "amgen",
+          "error": "HTTP 429"
+        }
+      ],
       "capped": [
         {
           "board": "roche",
@@ -121,8 +141,8 @@
         }
       ],
       "status": "partial",
-      "seconds": 311.9,
-      "carried": 26
+      "seconds": 272.6,
+      "carried": 186
     },
     "successfactors": {
       "boards": 6,
@@ -139,7 +159,7 @@
       ],
       "capped": [],
       "status": "partial",
-      "seconds": 71.1,
+      "seconds": 59.4,
       "carried": 78
     },
     "softgarden": {
@@ -148,7 +168,7 @@
       "errors": [],
       "capped": [],
       "status": "complete",
-      "seconds": 1.1,
+      "seconds": 1.0,
       "carried": 0
     },
     "join": {
@@ -1730,7 +1750,7 @@
       ],
       "capped": [],
       "status": "failed",
-      "seconds": 218.2,
+      "seconds": 208.7,
       "carried": 363
     }
   }
