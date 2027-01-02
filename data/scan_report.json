@@ -1,27 +1,22 @@
 {
-  "generated_at": "2027-01-01T12:44:07Z",
-  "total_jobs": 14960,
-  "collected": 12362,
-  "carried": 2614,
-  "duplicates_removed": 16,
+  "generated_at": "2027-01-02T11:24:56Z",
+  "total_jobs": 14936,
+  "collected": 13278,
+  "carried": 1792,
+  "duplicates_removed": 134,
   "sources": {
     "arbeitnow": {
       "boards": 1,
-      "jobs": 0,
-      "errors": [
-        {
-          "board": "arbeitnow",
-          "error": "HTTP 429"
-        }
-      ],
+      "jobs": 922,
+      "errors": [],
       "capped": [],
-      "status": "failed",
-      "seconds": 20.8,
-      "carried": 806
+      "status": "complete",
+      "seconds": 24.2,
+      "carried": 0
     },
     "bundesagentur": {
       "boards": 1,
-      "jobs": 4585,
+      "jobs": 4567,
       "errors": [],
       "capped": [
         {
@@ -30,7 +25,7 @@
         }
       ],
       "status": "partial",
-      "seconds": 55.7,
+      "seconds": 60.4,
       "carried": 0
     },
     "greenhouse": {
@@ -44,7 +39,7 @@
       ],
       "capped": [],
       "status": "partial",
-      "seconds": 31.8,
+      "seconds": 33.0,
       "carried": 0
     },
     "ashby": {
@@ -53,16 +48,16 @@
       "errors": [],
       "capped": [],
       "status": "complete",
-      "seconds": 17.7,
+      "seconds": 19.2,
       "carried": 0
     },
     "smartrecruiters": {
       "boards": 35,
-      "jobs": 4333,
+      "jobs": 4331,
       "errors": [],
       "capped": [],
       "status": "complete",
-      "seconds": 47.8,
+      "seconds": 49.8,
       "carried": 0
     },
     "lever": {
@@ -71,7 +66,7 @@
       "errors": [],
       "capped": [],
       "status": "complete",
-      "seconds": 19.8,
+      "seconds": 32.6,
       "carried": 0
     },
     "personio": {
@@ -80,7 +75,7 @@
       "errors": [],
       "capped": [],
       "status": "complete",
-      "seconds": 5.1,
+      "seconds": 4.6,
       "carried": 0
     },
     "recruitee": {
@@ -89,7 +84,7 @@
       "errors": [],
       "capped": [],
       "status": "complete",
-      "seconds": 6.1,
+      "seconds": 6.4,
       "carried": 0
     },
     "teamtailor": {
@@ -98,7 +93,7 @@
       "errors": [],
       "capped": [],
       "status": "complete",
-      "seconds": 4.4,
+      "seconds": 4.5,
       "carried": 0
     },
     "dvinci": {
@@ -107,13 +102,17 @@
       "errors": [],
       "capped": [],
       "status": "complete",
-      "seconds": 1.8,
+      "seconds": 2.2,
       "carried": 0
     },
     "workday": {
       "boards": 20,
-      "jobs": 26,
+      "jobs": 41,
       "errors": [
+        {
+          "board": "philips",
+          "error": "HTTP 429"
+        },
         {
           "board": "accenture",
           "error": "HTTP 429"
@@ -127,11 +126,11 @@
           "error": "HTTP 429"
         },
         {
-          "board": "jj",
+          "board": "getec",
           "error": "HTTP 429"
         },
         {
-          "board": "getec",
+          "board": "logitech",
           "error": "HTTP 429"
         },
         {
@@ -140,14 +139,6 @@
         },
         {
           "board": "thermofisher",
-          "error": "HTTP 429"
-        },
-        {
-          "board": "alcon",
-          "error": "HTTP 429"
-        },
-        {
-          "board": "ferring",
           "error": "HTTP 429"
         },
         {
@@ -175,22 +166,18 @@
           "error": "HTTP 429"
         },
         {
-          "board": "alpiq",
-          "error": "HTTP 429"
-        },
-        {
           "board": "pierrefabre",
           "error": "HTTP 429"
         }
       ],
       "capped": [],
       "status": "partial",
-      "seconds": 292.3,
-      "carried": 1367
+      "seconds": 296.1,
+      "carried": 1351
     },
     "successfactors": {
       "boards": 6,
-      "jobs": 1351,
+      "jobs": 1350,
       "errors": [
         {
           "board": "jobs.bayer.com",
@@ -203,7 +190,7 @@
       ],
       "capped": [],
       "status": "partial",
-      "seconds": 64.8,
+      "seconds": 72.3,
       "carried": 78
     },
     "softgarden": {
@@ -212,7 +199,7 @@
       "errors": [],
       "capped": [],
       "status": "complete",
-      "seconds": 1.1,
+      "seconds": 1.2,
       "carried": 0
     },
     "join": {
@@ -1794,7 +1781,7 @@
       ],
       "capped": [],
       "status": "failed",
-      "seconds": 205.9,
+      "seconds": 207.0,
       "carried": 363
     }
   }
